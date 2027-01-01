@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>BAN Explorer</title>
+    <link data-trunk rel="rust" data-wasm-opt="s">
+    <style>
+        html, body { margin: 0; padding: 0; height: 100%; overflow: hidden; background: #1b1b1b; color: #ccc; font-family: sans-serif; }
+        canvas { width: 100%; height: 100%; }
+        #loading { position: absolute; top: 45%; width: 100%; text-align: center; }
+    </style>
+</head>
+<body>
+    <p id="loading">Chargement…</p>
+    <canvas id="app"></canvas>
+</body>
+</html>
